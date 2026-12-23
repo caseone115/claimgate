@@ -1,5 +1,7 @@
 # ClaimGate for MCP clients
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-caseone115-claimgate-e64171a5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-caseone115-claimgate-e64171a5)
+
 An MCP server that gates marketing copy **before** it publishes. Give it a
 draft and whatever evidence you already hold; it reports which claims cannot be
 tied to that evidence, which of your own policy rules the draft breaks, and
